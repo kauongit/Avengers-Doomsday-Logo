@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Practice</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anton"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <h1>Original<br />↓</h1>
+    <img src="Avenger Doomsday Logo.png" alt="Avengers Image" width="100%" />
+    <h1>What I made<br />↓</h1>
+    <div id="logo">
+      <div class="above">
+        <span id="marvel">MARVEL</span>
+        <span id="studios">STUDIOS</span>
+      </div>
+      <div class="main">
+        <span> Avengers </span>
+      </div>
+      <div class="below">DOOMSDAY</div>
+    </div>
+
+    <style>
+      /* for avengers */
+      @font-face {
+        font-family: "Avengers 3D";
+        src: url("Avengers 3D.ttf");
+      }
+
+      /* for studios */
+      @font-face {
+        font-family: "kenyan coffee rg";
+        src: url("kenyan coffee rg.otf");
+      }
+
+      /* for doomsday */
+      @font-face {
+        font-family: "bankgothic bold";
+        src: url("bankgothic bold.ttf");
+      }
+
+      body {
+        background-color: #000000;
+        text-align: center;
+        color: white;
+      }
+
+      #logo {
+        padding: 5em;
+      }
+
+      .above {
+        margin-left: 7em;
+        margin-bottom: -2em;
+      }
+
+      #marvel {
+        padding-left: 0.1em;
+        padding-right: 0.1em;
+        background-color: #f0141e;
+        font-family: "Anton";
+      }
+
+      #studios {
+        border-top: 1px solid white;
+        border-bottom: 1px solid white;
+        font-family: "kenyan coffee rg";
+      }
+
+      .main {
+        font-size: 8em;
+        font-family: "Avengers 3D";
+      }
+
+      .below {
+        margin-top: -1em;
+        border-top: 4px solid gray;
+        border-bottom: 4px solid gray;
+        display: inline-block;
+        transform: skewX(-12deg);
+        color: #3e8e41;
+        font-size: 2.5em;
+        margin-left: 3em;
+        font-family: "bankgothic bold";
+      }
+    </style>
+  </body>
+</html>
